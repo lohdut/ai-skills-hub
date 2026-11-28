@@ -65,7 +65,7 @@ ai-skills-hub/
 │
 ├── documentation/
 │   ├── obsidian-note-writer-skill.md
-│   └── draw-mermaid-diagram-skill.md
+│   └── obsidian-draw-mermaid-diagram-skill.md
 │
 ├── productivity/
 │   └── organize-local-directories-and-files.md
