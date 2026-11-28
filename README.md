@@ -61,7 +61,7 @@ Depending on the task, skills may also include safety checks, failure handling, 
 The repository will grow organically as new skills are developed and refined.
 
 ```text
-practical-ai-skills/
+ai-skills-hub/
 │
 ├── documentation/
 │   ├── obsidian-note-writer-skill.md
